@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FALLの小窝</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <canvas id="mouse-particles"></canvas>
+  <div id="circle-wipe"></div>
+
+  <nav class="sidebar">
+    <a href="#home" class="active" data-target="home">
+      <span class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+             stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10.5 12 3l9 7.5"/>
+          <path d="M5 9.5V21h14V9.5"/>
+          <path d="M10 21v-6h4v6"/>
+        </svg>
+      </span>
+      首页
+    </a>
+    <a href="#about" data-target="about">
+      <span class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+             stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="3.6"/>
+          <path d="M4.5 20.5c0-3.8 3.4-6.2 7.5-6.2s7.5 2.4 7.5 6.2"/>
+        </svg>
+      </span>
+      简介
+    </a>
+  </nav>
+
+  <section class="page page-home active" id="home">
+    <div class="bg bg-home"></div>
+    <div class="home-center">
+      <img src="images/avatar.jpg" alt="FALL" class="home-avatar">
+      <h1 class="home-name">FALL</h1>
+    </div>
+  </section>
+
+  <section class="page page-about" id="about">
+    <div class="bg bg-about"></div>
+
+    <div class="about-wrap">
+      <header class="about-header move-item">
+        <img src="images/avatar.jpg" alt="FALL" class="about-avatar">
+        <h2 class="about-name">FALL</h2>
+      </header>
+
+      <div class="about-main">
+        <p class="about-signature move-item">
+          我们的一生都在等待 但我们的一生不能只等待。因为等不来春风得意 等不到故人归乡 更等不起岁月无情<br>
+          有人等来了故事圆满 有人只等来了满心遗憾 有人只是习惯了慢慢等待
+        </p>
+
+        <div class="square-actions move-item">
+          <div class="action-dropdown" id="friend-dropdown">
+            <button type="button" class="action-btn" id="friend-trigger">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="8.5" r="3"/>
+                <path d="M3.5 19.5c0-3 2.5-5 5.5-5s5.5 2 5.5 5"/>
+                <path d="M16 6.2a3 3 0 0 1 0 5.6"/>
+                <path d="M17.5 19.5c0-2.2-.8-3.8-2.2-4.7"/>
+              </svg>
+              好友
+            </button>
+            <div class="action-pop friend-pop" id="friend-pop">
+              <a href="https://nelson898.github.io/" target="_blank" rel="noopener">
+                <span class="friend-dot"></span>Yuki
+              </a>
+            </div>
+          </div>
+
+          <div class="action-dropdown" id="reward-dropdown">
+            <button type="button" class="action-btn" id="reward-trigger">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.2 3.3 5 6.6 5c2 0 3.4 1.1 4.4 2.6h2C14 6.1 15.4 5 17.4 5c3.3 0 5.2 3.2 3.9 6.8C19.5 16.4 12 21 12 21z"/>
+              </svg>
+              打赏
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="social-grid move-item">
+        <a class="social-btn" href="https://youtube.com/@FALL_LY" target="_blank" title="YouTube">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"
+               stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.5" y="5.5" width="19" height="13" rx="3.8"/>
+            <path d="M10.4 9.4v5.2l4.4-2.6z"/>
+          </svg>
+        </a>
+        <a class="social-btn" href="https://x.com/FALL1145" target="_blank" title="X">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.5 4.5l6.5 7.5-6.5 7.5"/>
+            <path d="M19.5 4.5L13 12l6.5 7.5"/>
+          </svg>
+        </a>
+        <a class="social-btn" href="https://space.bilibili.com/531563692" target="_blank" title="Bilibili">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"
+               stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="7.5" width="18" height="12" rx="3"/>
+            <path d="M7.5 3.5l3 4M16.5 3.5l-3 4"/>
+            <path d="M9 12v2.4M15 12v2.4"/>
+          </svg>
+        </a>
+        <a class="social-btn" href="https://steamcommunity.com/profiles/76561199889646917/" target="_blank" title="Steam">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"
+               stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="8.5"/>
+            <path d="M8 17l4.5-4"/>
+            <circle cx="14.5" cy="11" r="2"/>
+          </svg>
+        </a>
+
+        <div class="social-pop-wrap" id="qq-wrap">
+          <button type="button" class="social-btn" id="qq-trigger" title="QQ">
+            <span class="qq-text-icon">QQ</span>
+          </button>
+          <div class="social-pop qq-pop" id="qq-pop">
+            <p class="pop-title">QQ 好友码</p>
+            <img src="images/qq-friend-qr.png" alt="QQ 好友码" class="qr-img">
+            <p class="pop-sub">扫码添加好友</p>
+          </div>
+        </div>
+
+        <div class="social-pop-wrap" id="mail-wrap">
+          <button type="button" class="social-btn" id="mail-trigger" title="邮箱">
+            <svg class="mail-icon-default" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"
+                 stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2.5" y="5" width="19" height="14" rx="2.5"/>
+              <path d="M3 7.2l9 6 9-6"/>
+            </svg>
+            <svg class="mail-icon-done" viewBox="0 0 24 24" fill="none" stroke="#3fae74" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+              <path d="M4 12.5l5 5L20 6.5"/>
+            </svg>
+          </button>
+          <div class="social-pop mail-pop" id="mail-pop">
+            <button type="button" class="mail-option" data-mail="FALLLY1145@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="5" width="19" height="14" rx="2.5"/>
+                <path d="M3 7.2l9 6 9-6"/>
+              </svg>
+              <span>Google 邮箱</span>
+            </button>
+            <button type="button" class="mail-option" data-mail="fantast_ly@qq.com">
+              <span class="qq-text-icon small">QQ</span>
+              <span>QQ 邮箱</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 打赏面板：挂在 body 末尾，最高层级 -->
+  <div class="action-pop reward-pop" id="reward-pop">
+    <p class="reward-text-top">如果喜欢我的话 可以给我打赏呢。</p>
+    <div class="reward-codes">
+      <div class="reward-code-item">
+        <img src="images/wechat-pay.png" alt="微信收款码">
+        <span>微信</span>
+      </div>
+      <div class="reward-divider"></div>
+      <div class="reward-code-item">
+        <img src="images/alipay-pay.png" alt="支付宝收款码">
+        <span>支付宝</span>
+      </div>
+    </div>
+    <p class="reward-text-bottom">谢谢你。</p>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
